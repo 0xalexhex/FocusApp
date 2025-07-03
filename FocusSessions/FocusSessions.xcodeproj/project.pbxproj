@@ -1,0 +1,720 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		045C63C72E3531E400D5CCB7 /* SessionEditView 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045C63C62E3531E400D5CCB7 /* SessionEditView 2.swift */; };
+		045C63C92E3631F500D5CCB8 /* InteractiveTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045C63C82E3631F500D5CCB8 /* InteractiveTimelineView.swift */; };
+		047DFA5B2E2991EA00A669A3 /* CategoryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA572E2991EA00A669A3 /* CategoryEditorView.swift */; };
+		047DFA5C2E2991EA00A669A3 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA592E2991EA00A669A3 /* TimerView.swift */; };
+		047DFA5D2E2991EA00A669A3 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA532E2991EA00A669A3 /* SessionManager.swift */; };
+		047DFA5E2E2991EA00A669A3 /* SessionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA582E2991EA00A669A3 /* SessionHistoryView.swift */; };
+		047DFA5F2E2991EA00A669A3 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA512E2991EA00A669A3 /* Session.swift */; };
+		047DFA602E2991EA00A669A3 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA562E2991EA00A669A3 /* AnalyticsView.swift */; };
+		047DFA612E2991EA00A669A3 /* TimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA542E2991EA00A669A3 /* TimerViewModel.swift */; };
+		047DFA632E2BF3A900A669A3 /* ImportExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA622E2BF3A900A669A3 /* ImportExportView.swift */; };
+		047DFA642E3631E500A669A3 /* ManualSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047DFA652E3631E500A669A3 /* ManualSessionView.swift */; };
+		04834EC72E2FD8C7002C329B /* Shortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04834EC62E2FD8C7002C329B /* Shortcut.swift */; };
+		04834EC92E2FD8D7002C329B /* AnalyticsExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04834EC82E2FD8D7002C329B /* AnalyticsExport.swift */; };
+		A1B2C3D42B1234567890ABCD /* FocusSessionsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D32B1234567890ABCD /* FocusSessionsApp.swift */; };
+		A1B2C3D62B1234567890ABCD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D52B1234567890ABCD /* ContentView.swift */; };
+		A1B2C3D82B1234567890ABCD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D72B1234567890ABCD /* Assets.xcassets */; };
+		A1B2C3DB2B1234567890ABCD /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3DA2B1234567890ABCD /* Preview Assets.xcassets */; };
+		FACE01000000000000ABCDEF /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00000000000000ABCDEF /* Keychain.swift */; };
+		FACE01010000000000ABCDEF /* DayPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00010000000000ABCDEF /* DayPlan.swift */; };
+		FACE01020000000000ABCDEF /* AIPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00020000000000ABCDEF /* AIPlanner.swift */; };
+		FACE01030000000000ABCDEF /* DNDManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00030000000000ABCDEF /* DNDManager.swift */; };
+		FACE01040000000000ABCDEF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00040000000000ABCDEF /* SettingsView.swift */; };
+		FACE01050000000000ABCDEF /* DayPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00050000000000ABCDEF /* DayPlanView.swift */; };
+		FACE01060000000000ABCDEF /* ReplanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACE00060000000000ABCDEF /* ReplanView.swift */; };
+		FACEAA010000000000ABCD /* AIChat.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACEAA000000000000ABCD /* AIChat.swift */; };
+		FACEAA010100000000ABCD /* PlanChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACEAA000100000000ABCD /* PlanChatView.swift */; };
+		FACEBB00000200000000ABCD /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACEBB00000100000000ABCD /* Platform.swift */; };
+		F0C0000000000000000011 /* FocusSessionsiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C0000000000000000010 /* FocusSessionsiOSApp.swift */; };
+		F0C0000000000000000013 /* iOSRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C0000000000000000012 /* iOSRootView.swift */; };
+		F0C0000000000000000015 /* iOSTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C0000000000000000014 /* iOSTimerView.swift */; };
+		F0C0000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D72B1234567890ABCD /* Assets.xcassets */; };
+		F0CDEF0000000000000012 /* ModelCodableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0CDEF0000000000000011 /* ModelCodableTests.swift */; };
+		F0CDEF0000000000000014 /* AnalyticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0CDEF0000000000000013 /* AnalyticsTests.swift */; };
+		F0CDEF0000000000000016 /* AIChatTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0CDEF0000000000000015 /* AIChatTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		045C63C62E3531E400D5CCB7 /* SessionEditView 2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SessionEditView 2.swift"; sourceTree = "<group>"; };
+		045C63C82E3631F500D5CCB8 /* InteractiveTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveTimelineView.swift; sourceTree = "<group>"; };
+		047DFA512E2991EA00A669A3 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		047DFA532E2991EA00A669A3 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		047DFA542E2991EA00A669A3 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
+		047DFA562E2991EA00A669A3 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		047DFA572E2991EA00A669A3 /* CategoryEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryEditorView.swift; sourceTree = "<group>"; };
+		047DFA582E2991EA00A669A3 /* SessionHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionHistoryView.swift; sourceTree = "<group>"; };
+		047DFA592E2991EA00A669A3 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		047DFA622E2BF3A900A669A3 /* ImportExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportExportView.swift; sourceTree = "<group>"; };
+		047DFA652E3631E500A669A3 /* ManualSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualSessionView.swift; sourceTree = "<group>"; };
+		04834EC62E2FD8C7002C329B /* Shortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shortcut.swift; sourceTree = "<group>"; };
+		04834EC82E2FD8D7002C329B /* AnalyticsExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsExport.swift; sourceTree = "<group>"; };
+		A1B2C3D02B1234567890ABCD /* FocusSessions.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusSessions.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D32B1234567890ABCD /* FocusSessionsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSessionsApp.swift; sourceTree = "<group>"; };
+		A1B2C3D52B1234567890ABCD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D72B1234567890ABCD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3DA2B1234567890ABCD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A1B2C3DC2B1234567890ABCD /* FocusSessions.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FocusSessions.entitlements; sourceTree = "<group>"; };
+		FACE00000000000000ABCDEF /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		FACE00010000000000ABCDEF /* DayPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlan.swift; sourceTree = "<group>"; };
+		FACE00020000000000ABCDEF /* AIPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIPlanner.swift; sourceTree = "<group>"; };
+		FACE00030000000000ABCDEF /* DNDManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNDManager.swift; sourceTree = "<group>"; };
+		FACE00040000000000ABCDEF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FACE00050000000000ABCDEF /* DayPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlanView.swift; sourceTree = "<group>"; };
+		FACE00060000000000ABCDEF /* ReplanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplanView.swift; sourceTree = "<group>"; };
+		FACEAA000000000000ABCD /* AIChat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIChat.swift; sourceTree = "<group>"; };
+		FACEAA000100000000ABCD /* PlanChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanChatView.swift; sourceTree = "<group>"; };
+		FACEBB00000100000000ABCD /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
+		F0C0000000000000000010 /* FocusSessionsiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSessionsiOSApp.swift; sourceTree = "<group>"; };
+		F0C0000000000000000012 /* iOSRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSRootView.swift; sourceTree = "<group>"; };
+		F0C0000000000000000014 /* iOSTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSTimerView.swift; sourceTree = "<group>"; };
+		F0C0000000000000000008 /* FocusSessionsiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusSessionsiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0CDEF0000000000000011 /* ModelCodableTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelCodableTests.swift; sourceTree = "<group>"; };
+		F0CDEF0000000000000013 /* AnalyticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsTests.swift; sourceTree = "<group>"; };
+		F0CDEF0000000000000015 /* AIChatTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIChatTests.swift; sourceTree = "<group>"; };
+		F0CDEF0000000000000007 /* FocusSessionsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FocusSessionsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		F0CDEF0000000000000009 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B2C3C82B1234567890ABCD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B2C3CF2B1234567890ABCD;
+			remoteInfo = FocusSessions;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		F0CDEF0000000000000008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B2C3CF2B1234567890ABCD /* FocusSessions */;
+			targetProxy = F0CDEF0000000000000009 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3CD2B1234567890ABCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0C0000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0CDEF0000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		047DFA522E2991EA00A669A3 /* Models 2 */ = {
+			isa = PBXGroup;
+			children = (
+				FACEBB00000100000000ABCD /* Platform.swift */,
+				FACEAA000000000000ABCD /* AIChat.swift */,
+				FACE00000000000000ABCDEF /* Keychain.swift */,
+				FACE00010000000000ABCDEF /* DayPlan.swift */,
+				FACE00020000000000ABCDEF /* AIPlanner.swift */,
+				FACE00030000000000ABCDEF /* DNDManager.swift */,
+				04834EC82E2FD8D7002C329B /* AnalyticsExport.swift */,
+				04834EC62E2FD8C7002C329B /* Shortcut.swift */,
+				047DFA512E2991EA00A669A3 /* Session.swift */,
+			);
+			path = "Models 2";
+			sourceTree = "<group>";
+		};
+		047DFA552E2991EA00A669A3 /* ViewModels 2 */ = {
+			isa = PBXGroup;
+			children = (
+				047DFA532E2991EA00A669A3 /* SessionManager.swift */,
+				047DFA542E2991EA00A669A3 /* TimerViewModel.swift */,
+			);
+			path = "ViewModels 2";
+			sourceTree = "<group>";
+		};
+		047DFA5A2E2991EA00A669A3 /* Views 2 */ = {
+			isa = PBXGroup;
+			children = (
+				FACEAA000100000000ABCD /* PlanChatView.swift */,
+				FACE00040000000000ABCDEF /* SettingsView.swift */,
+				FACE00050000000000ABCDEF /* DayPlanView.swift */,
+				FACE00060000000000ABCDEF /* ReplanView.swift */,
+				045C63C62E3531E400D5CCB7 /* SessionEditView 2.swift */,
+				045C63C82E3631F500D5CCB8 /* InteractiveTimelineView.swift */,
+				047DFA622E2BF3A900A669A3 /* ImportExportView.swift */,
+				047DFA652E3631E500A669A3 /* ManualSessionView.swift */,
+				047DFA562E2991EA00A669A3 /* AnalyticsView.swift */,
+				047DFA572E2991EA00A669A3 /* CategoryEditorView.swift */,
+				047DFA582E2991EA00A669A3 /* SessionHistoryView.swift */,
+				047DFA592E2991EA00A669A3 /* TimerView.swift */,
+			);
+			path = "Views 2";
+			sourceTree = "<group>";
+		};
+		A1B2C3C72B1234567890ABCD = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D22B1234567890ABCD /* FocusSessions */,
+				F0CDEF0000000000000010 /* FocusSessionsTests */,
+				F0C0000000000000000016 /* FocusSessionsiOS */,
+				A1B2C3D12B1234567890ABCD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D12B1234567890ABCD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D02B1234567890ABCD /* FocusSessions.app */,
+				F0CDEF0000000000000007 /* FocusSessionsTests.xctest */,
+				F0C0000000000000000008 /* FocusSessionsiOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1B2C3D22B1234567890ABCD /* FocusSessions */ = {
+			isa = PBXGroup;
+			children = (
+				047DFA522E2991EA00A669A3 /* Models 2 */,
+				047DFA552E2991EA00A669A3 /* ViewModels 2 */,
+				047DFA5A2E2991EA00A669A3 /* Views 2 */,
+				A1B2C3D32B1234567890ABCD /* FocusSessionsApp.swift */,
+				A1B2C3D52B1234567890ABCD /* ContentView.swift */,
+				A1B2C3D72B1234567890ABCD /* Assets.xcassets */,
+				A1B2C3DC2B1234567890ABCD /* FocusSessions.entitlements */,
+				A1B2C3D92B1234567890ABCD /* Preview Content */,
+			);
+			path = FocusSessions;
+			sourceTree = "<group>";
+		};
+		A1B2C3D92B1234567890ABCD /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3DA2B1234567890ABCD /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F0C0000000000000000016 /* FocusSessionsiOS */ = {
+			isa = PBXGroup;
+			children = (
+				F0C0000000000000000010 /* FocusSessionsiOSApp.swift */,
+				F0C0000000000000000012 /* iOSRootView.swift */,
+				F0C0000000000000000014 /* iOSTimerView.swift */,
+			);
+			path = FocusSessionsiOS;
+			sourceTree = "<group>";
+		};
+		F0CDEF0000000000000010 /* FocusSessionsTests */ = {
+			isa = PBXGroup;
+			children = (
+				F0CDEF0000000000000011 /* ModelCodableTests.swift */,
+				F0CDEF0000000000000013 /* AnalyticsTests.swift */,
+				F0CDEF0000000000000015 /* AIChatTests.swift */,
+			);
+			path = FocusSessionsTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3CF2B1234567890ABCD /* FocusSessions */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3DF2B1234567890ABCD /* Build configuration list for PBXNativeTarget "FocusSessions" */;
+			buildPhases = (
+				A1B2C3CC2B1234567890ABCD /* Sources */,
+				A1B2C3CD2B1234567890ABCD /* Frameworks */,
+				A1B2C3CE2B1234567890ABCD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusSessions;
+			productName = FocusSessions;
+			productReference = A1B2C3D02B1234567890ABCD /* FocusSessions.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F0C0000000000000000001 /* FocusSessionsiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0C0000000000000000002 /* Build configuration list for PBXNativeTarget "FocusSessionsiOS" */;
+			buildPhases = (
+				F0C0000000000000000005 /* Sources */,
+				F0C0000000000000000006 /* Frameworks */,
+				F0C0000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusSessionsiOS;
+			productName = FocusSessionsiOS;
+			productReference = F0C0000000000000000008 /* FocusSessionsiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F0CDEF0000000000000001 /* FocusSessionsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0CDEF0000000000000002 /* Build configuration list for PBXNativeTarget "FocusSessionsTests" */;
+			buildPhases = (
+				F0CDEF0000000000000005 /* Sources */,
+				F0CDEF0000000000000006 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F0CDEF0000000000000008 /* PBXTargetDependency */,
+			);
+			name = FocusSessionsTests;
+			productName = FocusSessionsTests;
+			productReference = F0CDEF0000000000000007 /* FocusSessionsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3C82B1234567890ABCD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					A1B2C3CF2B1234567890ABCD = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3CB2B1234567890ABCD /* Build configuration list for PBXProject "FocusSessions" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1B2C3C72B1234567890ABCD;
+			productRefGroup = A1B2C3D12B1234567890ABCD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3CF2B1234567890ABCD /* FocusSessions */,
+				F0CDEF0000000000000001 /* FocusSessionsTests */,
+				F0C0000000000000000001 /* FocusSessionsiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3CE2B1234567890ABCD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3DB2B1234567890ABCD /* Preview Assets.xcassets in Resources */,
+				A1B2C3D82B1234567890ABCD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0C0000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0C0000000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3CC2B1234567890ABCD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FACEBB00000200000000ABCD /* Platform.swift in Sources */,
+				FACEAA010000000000ABCD /* AIChat.swift in Sources */,
+				FACEAA010100000000ABCD /* PlanChatView.swift in Sources */,
+				FACE01000000000000ABCDEF /* Keychain.swift in Sources */,
+				FACE01010000000000ABCDEF /* DayPlan.swift in Sources */,
+				FACE01020000000000ABCDEF /* AIPlanner.swift in Sources */,
+				FACE01030000000000ABCDEF /* DNDManager.swift in Sources */,
+				FACE01040000000000ABCDEF /* SettingsView.swift in Sources */,
+				FACE01050000000000ABCDEF /* DayPlanView.swift in Sources */,
+				FACE01060000000000ABCDEF /* ReplanView.swift in Sources */,
+				A1B2C3D62B1234567890ABCD /* ContentView.swift in Sources */,
+				047DFA632E2BF3A900A669A3 /* ImportExportView.swift in Sources */,
+				047DFA642E3631E500A669A3 /* ManualSessionView.swift in Sources */,
+				04834EC92E2FD8D7002C329B /* AnalyticsExport.swift in Sources */,
+				A1B2C3D42B1234567890ABCD /* FocusSessionsApp.swift in Sources */,
+				045C63C72E3531E400D5CCB7 /* SessionEditView 2.swift in Sources */,
+				045C63C92E3631F500D5CCB8 /* InteractiveTimelineView.swift in Sources */,
+				047DFA5B2E2991EA00A669A3 /* CategoryEditorView.swift in Sources */,
+				047DFA5C2E2991EA00A669A3 /* TimerView.swift in Sources */,
+				047DFA5D2E2991EA00A669A3 /* SessionManager.swift in Sources */,
+				047DFA5E2E2991EA00A669A3 /* SessionHistoryView.swift in Sources */,
+				047DFA5F2E2991EA00A669A3 /* Session.swift in Sources */,
+				047DFA602E2991EA00A669A3 /* AnalyticsView.swift in Sources */,
+				047DFA612E2991EA00A669A3 /* TimerViewModel.swift in Sources */,
+				04834EC72E2FD8C7002C329B /* Shortcut.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0C0000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FACEBB00000200000000ABCD /* Platform.swift in Sources */,
+				FACEAA010000000000ABCD /* AIChat.swift in Sources */,
+				FACEAA010100000000ABCD /* PlanChatView.swift in Sources */,
+				FACE01000000000000ABCDEF /* Keychain.swift in Sources */,
+				FACE01010000000000ABCDEF /* DayPlan.swift in Sources */,
+				FACE01020000000000ABCDEF /* AIPlanner.swift in Sources */,
+				FACE01030000000000ABCDEF /* DNDManager.swift in Sources */,
+				FACE01040000000000ABCDEF /* SettingsView.swift in Sources */,
+				FACE01050000000000ABCDEF /* DayPlanView.swift in Sources */,
+				FACE01060000000000ABCDEF /* ReplanView.swift in Sources */,
+				A1B2C3D62B1234567890ABCD /* ContentView.swift in Sources */,
+				047DFA632E2BF3A900A669A3 /* ImportExportView.swift in Sources */,
+				047DFA642E3631E500A669A3 /* ManualSessionView.swift in Sources */,
+				04834EC92E2FD8D7002C329B /* AnalyticsExport.swift in Sources */,
+				A1B2C3D42B1234567890ABCD /* FocusSessionsApp.swift in Sources */,
+				045C63C72E3531E400D5CCB7 /* SessionEditView 2.swift in Sources */,
+				045C63C92E3631F500D5CCB8 /* InteractiveTimelineView.swift in Sources */,
+				047DFA5B2E2991EA00A669A3 /* CategoryEditorView.swift in Sources */,
+				047DFA5C2E2991EA00A669A3 /* TimerView.swift in Sources */,
+				047DFA5D2E2991EA00A669A3 /* SessionManager.swift in Sources */,
+				047DFA5E2E2991EA00A669A3 /* SessionHistoryView.swift in Sources */,
+				047DFA5F2E2991EA00A669A3 /* Session.swift in Sources */,
+				047DFA602E2991EA00A669A3 /* AnalyticsView.swift in Sources */,
+				047DFA612E2991EA00A669A3 /* TimerViewModel.swift in Sources */,
+				04834EC72E2FD8C7002C329B /* Shortcut.swift in Sources */,
+				F0C0000000000000000011 /* FocusSessionsiOSApp.swift in Sources */,
+				F0C0000000000000000013 /* iOSRootView.swift in Sources */,
+				F0C0000000000000000015 /* iOSTimerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0CDEF0000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0CDEF0000000000000012 /* ModelCodableTests.swift in Sources */,
+				F0CDEF0000000000000014 /* AnalyticsTests.swift in Sources */,
+				F0CDEF0000000000000016 /* AIChatTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3DD2B1234567890ABCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1B2C3DE2B1234567890ABCD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A1B2C3E02B1234567890ABCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = FocusSessions/FocusSessions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"FocusSessions/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FocusSessions;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1B2C3E12B1234567890ABCD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = FocusSessions/FocusSessions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"FocusSessions/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FocusSessions;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F0C0000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FocusSessionsiOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F0C0000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FocusSessionsiOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F0CDEF0000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FocusSessionsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusSessions.app/Contents/MacOS/FocusSessions";
+			};
+			name = Debug;
+		};
+		F0CDEF0000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FocusSessionsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusSessions.app/Contents/MacOS/FocusSessions";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3CB2B1234567890ABCD /* Build configuration list for PBXProject "FocusSessions" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3DD2B1234567890ABCD /* Debug */,
+				A1B2C3DE2B1234567890ABCD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3DF2B1234567890ABCD /* Build configuration list for PBXNativeTarget "FocusSessions" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3E02B1234567890ABCD /* Debug */,
+				A1B2C3E12B1234567890ABCD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0C0000000000000000002 /* Build configuration list for PBXNativeTarget "FocusSessionsiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0C0000000000000000003 /* Debug */,
+				F0C0000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0CDEF0000000000000002 /* Build configuration list for PBXNativeTarget "FocusSessionsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0CDEF0000000000000003 /* Debug */,
+				F0CDEF0000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3C82B1234567890ABCD /* Project object */;
+}
