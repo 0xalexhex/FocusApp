@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(killall:*)",
+      "Bash(rm:*)",
+      "Bash(defaults delete:*)",
+      "Bash(sed:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(open:*)",
+      "Bash(/dev/null)",
+      "Bash(git checkout:*)",
+      "Bash(cp:*)",
+      "Bash(defaults read:*)",
+      "Bash(swift:*)",
+      "Bash(defaults:*)",
+      "Bash(plutil:*)",
+      "Bash(cat:*)",
+      "Bash(build/Build/Products/Release/FocusSessions.app/Contents/MacOS/FocusSessions)",
+      "Bash(python3 -m pip install Pillow --quiet)",
+      "Bash(python3:*)",
+      "Bash(chmod:*)",
+      "Bash(./create_logo.sh:*)",
+      "Bash(./create_icon_transparent.sh:*)",
+      "Bash(./create_final_icon.sh:*)",
+      "Bash(./create_matching_icon.sh:*)",
+      "Bash(./update_font_only.sh:*)",
+      "Bash(./create_pure_transparent.sh:*)",
+      "Bash(./white_text_only.sh:*)",
+      "Bash(./create_visible_icon.sh:*)",
+      "Bash(./blue_gradient_white_text.sh:*)",
+      "Bash(true)",
+      "Bash(/usr/bin/python3 -m pip install:*)",
+      "Bash(./create_transparent_sips.sh:*)",
+      "Bash(/usr/bin/python3:*)"
+    ],
+    "deny": []
+  }
+}
